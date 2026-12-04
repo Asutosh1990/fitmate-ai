@@ -1,0 +1,698 @@
+
+/* =========================================
+   FITMATE AI - ONBOARDING
+   Premium dark purple design
+========================================= */
+
+.onboarding-page {
+  min-height: 100vh;
+  background: #0c0814;
+  color: #fff;
+  font-family: inherit;
+  padding: 0 6%;
+  box-sizing: border-box;
+}
+
+.onboarding-header {
+  height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(255, 255, 255, .08);
+}
+
+.onboarding-brand {
+  background: none;
+  border: 0;
+  color: white;
+  font-size: 25px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.onboarding-brand span {
+  color: #a78bfa;
+}
+
+.onboarding-secure {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #b9a5e6;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+.onboarding-layout {
+  max-width: 1180px;
+  min-height: calc(100vh - 83px);
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr .85fr;
+  align-items: center;
+  gap: 8%;
+  padding: 55px 0;
+}
+
+.onboarding-content {
+  max-width: 570px;
+  width: 100%;
+  min-width: 0;
+}
+
+/* =========================================
+   PROGRESS
+========================================= */
+
+.onboarding-progress {
+  margin-bottom: 48px;
+}
+
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  color: #aa9abf;
+  font-size: 10px;
+  letter-spacing: 1.4px;
+  margin-bottom: 12px;
+}
+
+.progress-track {
+  height: 5px;
+  background: #292033;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #7c3aed, #c4a4ff);
+  border-radius: 20px;
+  transition: width .3s ease;
+}
+
+/* =========================================
+   HEADINGS AND INTRO
+========================================= */
+
+.eyebrow {
+  color: #b69af2;
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.coach-intro h1,
+.onboarding-complete h1 {
+  font-size: clamp(34px, 4vw, 49px);
+  line-height: 1.12;
+  letter-spacing: -1.8px;
+  margin: 14px 0;
+}
+
+.coach-intro p,
+.onboarding-complete > p {
+  color: #b8adc8;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+
+/* =========================================
+   FITNESS GOAL CARDS
+========================================= */
+
+.choice-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 13px;
+}
+
+.choice-card {
+  position: relative;
+  min-height: 145px;
+  text-align: left;
+  padding: 20px;
+  border: 1px solid #332740;
+  border-radius: 15px;
+  background: #171020;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: .2s ease;
+}
+
+.choice-card:hover,
+.experience-card:hover,
+.option:hover {
+  border-color: #9670e8;
+  transform: translateY(-2px);
+}
+
+.choice-card.selected,
+.experience-card.selected,
+.option.selected {
+  border-color: #a78bfa;
+  background: rgba(124, 58, 237, .18);
+  box-shadow: 0 0 0 1px rgba(167, 139, 250, .18);
+}
+
+.choice-icon {
+  font-size: 25px;
+}
+
+.choice-title {
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.choice-description {
+  color: #a99bb8;
+  font-size: 12px;
+}
+
+.choice-check {
+  position: absolute;
+  right: 13px;
+  top: 13px;
+  width: 22px;
+  height: 22px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #8b5cf6;
+}
+
+/* =========================================
+   EXPERIENCE LEVEL
+========================================= */
+
+.vertical-choices {
+  display: grid;
+  gap: 13px;
+}
+
+.experience-card {
+  background: #171020;
+  border: 1px solid #332740;
+  border-radius: 14px;
+  color: white;
+  padding: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.experience-card span:first-child {
+  display: grid;
+  gap: 7px;
+}
+
+.experience-card strong {
+  font-size: 16px;
+}
+
+.experience-card small {
+  color: #aa9bb9;
+  font-size: 13px;
+}
+
+.radio-indicator {
+  width: 20px;
+  height: 20px;
+  border: 1px solid #766486;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.radio-indicator span {
+  width: 10px;
+  height: 10px;
+  background: #b69af2;
+  border-radius: 50%;
+}
+
+/* =========================================
+   WEEKLY SCHEDULE
+========================================= */
+
+.schedule-choices {
+  display: grid;
+  gap: 28px;
+}
+
+.schedule-field label {
+  display: block;
+  color: #e6dff0;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.option-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.option {
+  border: 1px solid #332740;
+  background: #171020;
+  color: white;
+  padding: 15px 10px;
+  border-radius: 11px;
+  cursor: pointer;
+  transition: .2s ease;
+  font: inherit;
+}
+
+/* =========================================
+   PERSONAL DETAILS FORM
+========================================= */
+
+.onboarding-form-fields {
+  display: grid;
+  gap: 17px;
+  width: 100%;
+}
+
+.onboarding-input-group {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.onboarding-input-group label {
+  color: #e6dff0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.onboarding-input-group label span {
+  color: #93859f;
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.onboarding-input-group input,
+.onboarding-input-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 15px;
+  border: 1px solid #392b49;
+  border-radius: 10px;
+  background: #171020;
+  color: #fff;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.onboarding-input-group input {
+  min-height: 45px;
+}
+
+.onboarding-input-group input:focus,
+.onboarding-input-group textarea:focus {
+  border-color: #a78bfa;
+  box-shadow: 0 0 0 3px rgba(167, 139, 250, .1);
+}
+
+.onboarding-input-group input::placeholder,
+.onboarding-input-group textarea::placeholder {
+  color: #80738f;
+}
+
+.onboarding-input-group textarea {
+  resize: vertical;
+  min-height: 75px;
+  line-height: 1.6;
+}
+
+.onboarding-input-group .option-grid {
+  margin-top: 2px;
+}
+
+/* =========================================
+   FORM ERRORS AND LOADING
+========================================= */
+
+.onboarding-error {
+  color: #ff9baf;
+  background: rgba(255, 75, 110, .09);
+  border: 1px solid rgba(255, 100, 130, .25);
+  border-radius: 9px;
+  padding: 12px 14px;
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 18px 0 0;
+}
+
+.onboarding-spinner {
+  animation: onboarding-spin 1s linear infinite;
+  flex-shrink: 0;
+}
+
+@keyframes onboarding-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================================
+   NAVIGATION BUTTONS
+========================================= */
+
+.onboarding-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.back-button,
+.continue-button {
+  min-height: 51px;
+  border-radius: 11px;
+  padding: 0 23px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: .2s ease;
+}
+
+.back-button {
+  background: transparent;
+  color: #c5b7d6;
+  border: 1px solid #44354f;
+}
+
+.back-button:hover {
+  border-color: #9670e8;
+  color: #fff;
+}
+
+.continue-button {
+  background: linear-gradient(110deg, #7c3aed, #9b6df0);
+  color: white;
+  border: 0;
+  min-width: 155px;
+  box-shadow: 0 8px 25px rgba(124, 58, 237, .2);
+}
+
+.continue-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(124, 58, 237, .35);
+}
+
+.continue-button:disabled,
+.back-button:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.onboarding-note {
+  color: #80738f;
+  font-size: 11px;
+  line-height: 1.6;
+  margin-top: 20px;
+}
+
+/* =========================================
+   AI COACH VISUAL PANEL
+========================================= */
+
+.onboarding-coach {
+  position: relative;
+  min-height: 590px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  overflow: hidden;
+  border: 1px solid rgba(167, 139, 250, .15);
+  border-radius: 26px;
+  background: radial-gradient(
+    ellipse at 50% 35%,
+    #38205a 0%,
+    #1b1029 42%,
+    #110b19 78%
+  );
+  padding: 28px;
+  box-sizing: border-box;
+}
+
+.coach-glow {
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  top: 60px;
+  background: #8b5cf6;
+  filter: blur(120px);
+  opacity: .24;
+}
+
+.onboarding-robot {
+  position: absolute;
+  width: 90%;
+  max-height: 470px;
+  top: 15px;
+  object-fit: contain;
+  z-index: 1;
+}
+
+.coach-message {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 23px;
+  border: 1px solid rgba(255, 255, 255, .12);
+  background: rgba(14, 9, 23, .83);
+  backdrop-filter: blur(14px);
+  border-radius: 17px;
+  box-sizing: border-box;
+}
+
+.coach-status {
+  color: #bba4ed;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.coach-status span {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 7px;
+  background: #8ef0b0;
+  border-radius: 50%;
+}
+
+.coach-message h2 {
+  font-size: 23px;
+  line-height: 1.3;
+  margin: 15px 0 9px;
+}
+
+.coach-message p {
+  color: #b9acc9;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.coach-decoration {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  font-size: 9px;
+  color: #b49bdc;
+  letter-spacing: 2px;
+  z-index: 2;
+}
+
+/* =========================================
+   COMPLETION SUMMARY
+========================================= */
+
+.onboarding-complete {
+  width: 100%;
+}
+
+.complete-icon {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  border-radius: 18px;
+  background: rgba(139, 92, 246, .2);
+  color: #c4a4ff;
+  margin-bottom: 25px;
+}
+
+.summary-card {
+  padding: 8px 22px;
+  border: 1px solid #392b49;
+  border-radius: 15px;
+  background: #171020;
+}
+
+.summary-card div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 17px 0;
+  border-bottom: 1px solid #30243c;
+}
+
+.summary-card div:last-child {
+  border-bottom: 0;
+}
+
+.summary-card span {
+  color: #a99bb8;
+  font-size: 13px;
+}
+
+.summary-card strong {
+  text-align: right;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.summary-button {
+  width: 100%;
+  margin-top: 24px;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 850px) {
+  .onboarding-layout {
+    grid-template-columns: 1fr;
+    max-width: 580px;
+    gap: 35px;
+  }
+
+  .onboarding-coach {
+    min-height: 440px;
+    grid-row: 1;
+  }
+
+  .onboarding-robot {
+    max-height: 330px;
+  }
+
+  .onboarding-content {
+    grid-row: 2;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 520px) {
+  .onboarding-page {
+    padding: 0 20px;
+  }
+
+  .onboarding-header {
+    height: 68px;
+  }
+
+  .onboarding-brand {
+    font-size: 22px;
+  }
+
+  .onboarding-secure {
+    font-size: 8px;
+    letter-spacing: .7px;
+  }
+
+  .onboarding-layout {
+    padding: 30px 0;
+    gap: 30px;
+  }
+
+  .onboarding-coach {
+    min-height: 330px;
+    border-radius: 20px;
+    padding: 18px;
+  }
+
+  .onboarding-robot {
+    max-height: 245px;
+  }
+
+  .coach-message {
+    padding: 15px;
+  }
+
+  .coach-message h2 {
+    font-size: 19px;
+  }
+
+  .onboarding-progress {
+    margin-bottom: 30px;
+  }
+
+  .choice-card {
+    min-height: 130px;
+    padding: 15px;
+  }
+
+  .coach-intro h1,
+  .onboarding-complete h1 {
+    font-size: 35px;
+  }
+
+  .onboarding-form-fields {
+    gap: 13px;
+  }
+
+  .summary-card {
+    padding: 8px 15px;
+  }
+
+  .summary-card div {
+    padding: 14px 0;
+  }
+
+  .summary-card span,
+  .summary-card strong {
+    font-size: 12px;
+  }
+
+  .back-button,
+  .continue-button {
+    padding: 0 15px;
+    min-width: 0;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.onboarding-page button:focus-visible,
+.onboarding-page input:focus-visible,
+.onboarding-page textarea:focus-visible {
+  outline: 2px solid #c4a4ff;
+  outline-offset: 3px;
+}
